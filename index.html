@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Software releases and support for ROCCA collaborators.">
+  <title>Release Hub | ROCCA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="https://roccaplatform.org/" aria-label="ROCCA Platform home">ROCCA<span>Platform</span></a>
+      <nav aria-label="Release hub">
+        <a href="#release">Releases</a>
+        <a href="#testing">Synthetic tests</a>
+        <a href="#support">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <p class="platform-name">Rare Ovarian Cancer Collaborative Analytics Platform</p>
+        <h1>ROCCA Release Hub</h1>
+        <p>Get the ROCCA app, test your local setup with synthetic data, and find support for your site.</p>
+        <div class="actions">
+          <a class="button primary" href="#release">Download latest release</a>
+          <a class="button" href="#testing">Run a synthetic test</a>
+          <a class="button" href="#support">Report an issue</a>
+        </div>
+      </div>
+    </section>
+    <div class="wrap content">
+      <section id="release" aria-labelledby="release-title">
+        <h2 id="release-title">Latest release</h2>
+        <div class="panel">
+          <h3>Awaiting publication</h3>
+          <p>The approved app ZIP, matching PDF installation manual, release date, and release notes will be available here.</p>
+        </div>
+        <h3 class="history">Previous releases</h3>
+        <p>Past versions and their matching manuals will be listed here as releases are published.</p>
+      </section>
+      <section id="testing" aria-labelledby="testing-title">
+        <h2 id="testing-title">Test your local setup</h2>
+        <p>Launch ROCCA locally with R and Quarto using the installation manual for your release. Synthetic CSV downloads are pending publication.</p>
+        <div class="test-grid">
+          <article class="panel">
+            <h3>Generate an HTML report</h3>
+            <p class="filename">validation_demo_clean.csv</p>
+            <ol>
+              <li>Upload and validate the clean CSV.</li>
+              <li>Select <strong>HTML only</strong> and click <strong>Generate RSF</strong>.</li>
+              <li>Open the report index, a chapter, and an appendix to check navigation.</li>
+            </ol>
+          </article>
+          <article class="panel">
+            <h3>Check the date validation gate</h3>
+            <p class="filename">validation_demo_melbourne_dates.csv</p>
+            <ol>
+              <li>Upload and validate the CSV with the altered diagnosis date.</li>
+              <li>Confirm the dashboard flags the date error and displays a pass rate of 99.99% or lower.</li>
+              <li>Confirm <strong>Generate RSF</strong> is unavailable.</li>
+            </ol>
+          </article>
+        </div>
+      </section>
+      <section id="support" aria-labelledby="support-title">
+        <h2 id="support-title">Report an issue</h2>
+        <p>The GitHub issue form is pending setup. When reporting an issue, include your release ID, operating system, R and Quarto versions, steps to reproduce, expected and actual results, and the first relevant error.</p>
+        <p class="callout"><strong>Keep clinical data at your site.</strong> Use synthetic examples or reviewed diagnostics with identifying details removed in public issue reports.</p>
+        <details>
+          <summary>Diagnosis dates changed after opening a CSV in Excel</summary>
+          <p>Export a fresh raw CSV from REDCap and upload it directly to ROCCA. Resaving the file in Excel can change its date format.</p>
+        </details>
+        <details>
+          <summary>HTML report navigation on macOS</summary>
+          <p>The Melbourne macOS retest is pending. If navigation fails, use the clean synthetic CSV to reproduce the problem and capture the first Quarto error or the exact failing link with any identifying details removed.</p>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="https://roccaplatform.org/">ROCCA Platform</a></div></footer>
+</body>
+</html>
